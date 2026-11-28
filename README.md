@@ -8,63 +8,12 @@
   <p>
     <a href="https://linkedin.com/in/ilakian-puvanendra"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="https://x.com/iilakian"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-    <a href="https://instagram.com/ilakian_p"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   </p>
 </div>
 
 I'm an SRE intern at **Sysco LABS** and a CS undergrad at the **University of Westminster (IIT)**, based in Colombo. I build AI products end to end: fine-tuning open models, wiring them into real apps, and keeping them running in production.
 
 Most recently I built **[OptiLearn](https://github.com/Ilakiancs/OptiLearn)** for the Gemma 4 Good Hackathon 2026. It turns one teacher's laptop into an offline AI tutor for a whole classroom, using Gemma 4 fine-tuned with Unsloth.
-
-## Featured work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ilakiancs/OptiLearn">OptiLearn</a></h3>
-      An offline-first, multilingual AI classroom for refugee and underserved schools. One laptop serves tutoring, live translation, quizzes and reports to every device on the local network, with no internet needed.
-      <br/><br/>
-      <sub><b>Gemma 4</b> · Unsloth + LoRA · Ollama · Whisper · Next.js</sub><br/>
-      <sub><a href="https://github.com/Ilakiancs/OptiLearn/releases/latest">v1.0.1</a> · <a href="https://www.opti-learn.com/">opti-learn.com</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ilakiancs/QuickGPT">QuickGPT</a></h3>
-      ChatGPT in the macOS menu bar, one shortcut away. It's pure Swift and WebKit with no Electron: a ~2 MB binary using ~80 MB of memory at idle, with Apple Silicon and Intel builds.
-      <br/><br/>
-      <sub><b>Swift</b> · SwiftUI · WebKit · GitHub Actions CI</sub><br/>
-      <sub><a href="https://github.com/Ilakiancs/QuickGPT/releases/latest">v1.1.1</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ilakiancs/ashvault">Burn</a></h3>
-      A local-first mobile app that shows the real money lost to smoking and drinking, then helps you win it back with a forgiving taper plan. It's built on an append-only ledger and covered by 129 tests.
-      <br/><br/>
-      <sub><b>React Native</b> · Expo · TypeScript · SQLite + Drizzle</sub><br/>
-      <sub><a href="https://github.com/Ilakiancs/ashvault/releases/latest">v0.1.0</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ilakiancs/trm-recursion-analysis">TRM recursion analysis</a></h3>
-      A study of how recursion depth and model size trade off against generalization in Tiny Recursive Models, building on <i>Less is More: Recursive Reasoning with Tiny Networks</i> (2025).
-      <br/><br/>
-      <sub><b>PyTorch</b> · Jupyter</sub>
-    </td>
-  </tr>
-</table>
-
-## Lately
-
-<!-- LATELY:START -->
-| Project | Release | What it is | Updated |
-|:--|:--|:--|:--|
-| [**ashvault**](https://github.com/Ilakiancs/ashvault) | [`v0.1.0`](https://github.com/Ilakiancs/ashvault/releases/tag/v0.1.0) | Burn — a local-first React Native app that shows the real money lost to smoking and… | Nov 2026 |
-| [**QuickGPT**](https://github.com/Ilakiancs/QuickGPT) | [`v1.1.1`](https://github.com/Ilakiancs/QuickGPT/releases/tag/v1.1.1) | Native ChatGPT client for macOS, built in Swift | Nov 2026 |
-| [**wifi-spot-finder**](https://github.com/Ilakiancs/wifi-spot-finder) | – | Small macOS app for finding good Wi-Fi spots, picking a quieter channel, logging dropouts… | Nov 2026 |
-| [**trm-recursion-analysis**](https://github.com/Ilakiancs/trm-recursion-analysis) | – | Analysis of recursion depth, model size, and generalization efficiency in Tiny Recursive… | Sep 2026 |
-| [**OptiLearn**](https://github.com/Ilakiancs/OptiLearn) | [`v1.0.1`](https://github.com/Ilakiancs/OptiLearn/releases/tag/v1.0.1) | OptiLearn is an offline-first multilingual adaptive LMS for refugee and underserved… | Sep 2026 |
-<!-- LATELY:END -->
-
-<sub>Updated automatically every 6 hours from my public repositories.</sub>
 
 ## Stack
 

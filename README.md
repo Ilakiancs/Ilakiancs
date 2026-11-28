@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:333333,100:000000&text=Ilakian%20Puvanendra&fontColor=FFFFFF&fontSize=56&fontAlignY=42&desc=Site%20reliability%20%C2%B7%20Applied%20AI%20%C2%B7%20Full-stack&descSize=18&descAlignY=62" alt="Ilakian Puvanendra"/>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=84C2C0&center=true&vCenter=true&width=700&height=30&lines=SRE+intern+at+Sysco+LABS;Fine-tuned+Gemma+4+for+offline+classrooms;Shipping+AI+products+end+to+end" alt="SRE intern at Sysco LABS · Fine-tuned Gemma 4 for offline classrooms · Shipping AI products end to end"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=84C2C0&center=true&vCenter=true&width=700&height=30&lines=Fine-tuned+Gemma+4+for+offline+classrooms;Shipping+AI+products+end+to+end" alt="Fine-tuned Gemma 4 for offline classrooms · Shipping AI products end to end"/>
   </a>
 
   <p>
@@ -12,8 +12,6 @@
 </div>
 
 I'm an SRE intern at **Sysco LABS** and a CS undergrad at the **University of Westminster (IIT)**, based in Colombo. I build AI products end to end: fine-tuning open models, wiring them into real apps, and keeping them running in production.
-
-Most recently I built **[OptiLearn](https://github.com/Ilakiancs/OptiLearn)** for the Gemma 4 Good Hackathon 2026. It turns one teacher's laptop into an offline AI tutor for a whole classroom, using Gemma 4 fine-tuned with Unsloth.
 
 ## Stack
 

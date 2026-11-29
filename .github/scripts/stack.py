@@ -19,8 +19,8 @@ STACK = [
     [
         ("AI & ML", 2, [
             ("PyTorch", "pytorch"), ("Hugging Face", "huggingface"), ("Unsloth", None),
-            ("Gemma", "googlegemini"), ("Ollama", "ollama"), ("LangChain", "langchain"),
-            ("LangGraph", "langgraph"), ("MCP", "modelcontextprotocol"),
+            ("llama.cpp", None), ("Ollama", "ollama"), ("LangGraph", "langgraph"),
+            ("Langfuse", None), ("Promptfoo", None), ("MCP", "modelcontextprotocol"),
         ]),
         ("Languages", 1, [
             ("TypeScript", "typescript"), ("Python", "python"), ("Go", "go"),
@@ -28,23 +28,23 @@ STACK = [
         ]),
     ],
     [
-        ("Frontend & mobile", 1, [
-            ("React", "react"), ("React Native", "react"), ("Next.js", "nextdotjs"),
+        ("Frontend & desktop", 1, [
+            ("React", "react"), ("Next.js", "nextdotjs"), ("Tauri v2", "tauri"),
             ("Tailwind", "tailwindcss"), ("Svelte", "svelte"), ("Vite", "vite"),
         ]),
         ("Backend", 1, [
             ("Node.js", "nodedotjs"), ("Bun", "bun"), ("FastAPI", "fastapi"),
-            ("Django", "django"), ("Spring Boot", "springboot"),
+            ("Django", "django"), ("Spring Boot", "springboot"), ("Drizzle", "drizzle"),
         ]),
         ("Data", 1, [
-            ("PostgreSQL", "postgresql"), ("Redis", "redis"), ("Supabase", "supabase"),
-            ("MongoDB", "mongodb"), ("MySQL", "mysql"),
+            ("PostgreSQL", "postgresql"), ("pgvector", None), ("Redis", "redis"),
+            ("Supabase", "supabase"), ("MongoDB", "mongodb"), ("MySQL", "mysql"),
         ]),
     ],
     [
         ("Cloud & SRE", 3, [
             ("Docker", "docker"), ("AWS", None), ("GCP", "googlecloud"),
-            ("Vercel", "vercel"), ("Actions", "githubactions"),
+            ("Cloudflare", "cloudflare"), ("Jenkins", "jenkins"), ("Travis CI", "travisci"),
             ("Prometheus", "prometheus"), ("Grafana", "grafana"), ("Linux", "linux"),
         ]),
     ],
@@ -74,7 +74,17 @@ def chip_w(label):
 
 
 def layout_chips(items, width):
-    """Flow chips left to right, wrapping at width. Returns [(x, y, label, slug)], height."""
+    """Flow chips into as few lines as fit, then even the lines out so nothing is left
+    stranded alone on the last one. Returns [(x, y, w, label, slug)], height."""
+    lines = lambda lim: flow(items, lim)[1]
+    lo, hi = max(chip_w(l) for l, _ in items), width
+    while hi - lo > 1:                          # narrowest width with the same line count
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if lines(mid) > lines(width) else (lo, mid)
+    return flow(items, hi)
+
+
+def flow(items, width):
     x = y = 0
     out = []
     for label, slug in items:
@@ -95,7 +105,7 @@ def icon_svg(slug, label, x, y, t):
     return (f'<rect x="{x + .5:.2f}" y="{y + .5:.2f}" width="{ICON - 1}" height="{ICON - 1}" rx="3.5" '
             f'fill="none" stroke="{t["icon"]}" stroke-width="1.2"/>'
             f'<text x="{x + ICON / 2:.2f}" y="{y + ICON / 2 + 3.2:.2f}" text-anchor="middle" '
-            f'font-size="8.5" font-weight="700" fill="{t["icon"]}">{escape(label[0])}</text>')
+            f'font-size="8.5" font-weight="700" fill="{t["icon"]}">{escape(label[0].upper())}</text>')
 
 
 def render(theme):

@@ -43,7 +43,7 @@ license:      open to collaborations
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-  <img width="100%" alt="Tech stack: AI and ML (PyTorch, Hugging Face, Unsloth, Gemma, Ollama, LangChain, LangGraph, MCP), languages (TypeScript, Python, Go, Swift, Java, C++, PHP), frontend and mobile, backend, data, and cloud and SRE tools" src="assets/stack-light.svg" />
+  <img width="100%" alt="Tech stack: AI and ML (PyTorch, Hugging Face, Unsloth, llama.cpp, Ollama, LangGraph, Langfuse, Promptfoo, MCP), languages, frontend and desktop, backend, data, and cloud and SRE tools" src="assets/stack-light.svg" />
 </picture>
 
 ## Training run

@@ -1,9 +1,12 @@
-name: Generate Snake
+name: Training run
 
 on:
   schedule:
     - cron: "30 18 * * *"   # 00:00 SLT = 18:30 UTC previous day
-  workflow_dispatch:         # allow manual trigger
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -11,12 +14,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ilakiancs
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+      - name: Draw contributions as a loss curve
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/training_run.py ilakiancs dist
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

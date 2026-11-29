@@ -13,6 +13,31 @@
 
 I'm an SRE intern at **Sysco LABS** and a CS undergrad at the **University of Westminster (IIT)**, based in Colombo. I build AI products end to end: fine-tuning open models, wiring them into real apps, and keeping them running in production.
 
+## Model card
+
+```yaml
+model:        ilakian-puvanendra
+version:      2026.11
+base:         CS undergrad, University of Westminster (IIT)
+fine_tuned:   SRE intern on production systems at Sysco LABS
+domains:      [applied-ai, full-stack, reliability]
+deployment:   Colombo, Sri Lanka
+license:      open to collaborations
+```
+
+**Intended use.** Taking an AI feature from a notebook to something people rely on: choosing and fine-tuning an open model, building the app around it, and keeping it up once it's live.
+
+**Evaluation.**
+
+| Benchmark | Task | Result |
+|:--|:--|:--|
+| [OptiLearn](https://github.com/Ilakiancs/OptiLearn) | Offline AI classroom on one laptop | Gemma 4 + Unsloth LoRA, no internet needed |
+| [QuickGPT](https://github.com/Ilakiancs/QuickGPT) | Native macOS ChatGPT client | ~2 MB binary, ~80 MB RAM at idle |
+| [Burn](https://github.com/Ilakiancs/ashvault) | Local-first habit-cost tracker | 129 tests on an append-only ledger |
+| [TRM study](https://github.com/Ilakiancs/trm-recursion-analysis) | Recursion depth vs. generalization | Tiny Recursive Models in PyTorch |
+
+**Known limitations.** Strong prior toward offline-first designs. Asks "what happens when this goes down?" in every design review.
+
 ## Stack
 
 <picture>
@@ -21,13 +46,14 @@ I'm an SRE intern at **Sysco LABS** and a CS undergrad at the **University of We
   <img width="100%" alt="Tech stack: AI and ML (PyTorch, Hugging Face, Unsloth, Gemma, Ollama, LangChain, LangGraph, MCP), languages (TypeScript, Python, Go, Swift, Java, C++, PHP), frontend and mobile, backend, data, and cloud and SRE tools" src="assets/stack-light.svg" />
 </picture>
 
-<div align="center">
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ilakiancs/Ilakiancs/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilakiancs/Ilakiancs/output/github-snake.svg" />
-    <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/ilakiancs/Ilakiancs/output/github-snake.svg" />
-  </picture>
-</div>
+## Training run
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ilakiancs/Ilakiancs/output/training-run-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilakiancs/Ilakiancs/output/training-run-light.svg" />
+  <img width="100%" alt="The last year of GitHub contributions drawn as a model's training-loss curve" src="https://raw.githubusercontent.com/ilakiancs/Ilakiancs/output/training-run-light.svg" />
+</picture>
+
+<sub>My last 12 months of contributions, plotted as a training-loss curve. Each week is one step, and loss falls as the work adds up. Rebuilt daily.</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=84C2C0&height=70&section=footer" alt=""/>

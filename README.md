@@ -15,42 +15,11 @@ I'm an SRE intern at **Sysco LABS** and a CS undergrad at the **University of We
 
 ## Stack
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,python,java,go,swift,php,cpp" alt="TypeScript, Python, Java, Go, Swift, PHP, C++"/></td>
-  </tr>
-  <tr>
-    <td><b>Frontend & mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,svelte,vite" alt="React and React Native, Next.js, Tailwind CSS, Svelte, Vite"/></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,spring,django,fastapi,bun" alt="Node.js, Spring Boot, Django, FastAPI, Bun"/></td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase" alt="PostgreSQL, MySQL, MongoDB, Redis, Supabase"/></td>
-  </tr>
-  <tr>
-    <td><b>AI & ML</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch"/>
-      <br/>
-      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-      <img src="https://img.shields.io/badge/Unsloth-0B9E6F?style=for-the-badge" alt="Unsloth"/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"/>
-      <img src="https://img.shields.io/badge/Ollama-2B2B2B?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-      <img src="https://img.shields.io/badge/Gemma-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemma"/>
-      <img src="https://img.shields.io/badge/MCP-2B2B2B?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Cloud & SRE</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,aws,gcp,vercel,githubactions,prometheus,grafana,linux" alt="Docker, AWS, Google Cloud, Vercel, GitHub Actions, Prometheus, Grafana, Linux"/></td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img width="100%" alt="Tech stack: AI and ML (PyTorch, Hugging Face, Unsloth, Gemma, Ollama, LangChain, LangGraph, MCP), languages (TypeScript, Python, Go, Swift, Java, C++, PHP), frontend and mobile, backend, data, and cloud and SRE tools" src="assets/stack-light.svg" />
+</picture>
 
 <div align="center">
   <br/>
